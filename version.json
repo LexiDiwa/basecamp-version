@@ -1,5 +1,5 @@
 {
-  "version": "0.9.43",
-  "summary": "A customer can no longer get stuck in the launcher. Clicking a photo in About opened a full-size viewer whose arrows, X and Escape all did nothing at all - on a locked client there was no way out of it. Every overlay in the launcher now closes on Escape, on its X and on a click outside, from one place, and a test walks all nine of them.",
-  "url": "https://github.com/LexiDiwa/basecamp-launcher/releases/tag/v0.9.43"
+  "version": "10.0.0",
+  "summary": "Version 10: the booth's scan-to-phone works again on the new photo cloud and opens the photo itself, the crop is a real crop with handles on every side, PCs write only to a new Shared folder so Data can be locked, and a test copy can never be mistaken for the live shop.",
+  "url": "https://github.com/LexiDiwa/basecamp-launcher/releases/tag/v10.0.0"
 }
