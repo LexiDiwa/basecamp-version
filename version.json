@@ -1,5 +1,5 @@
 {
-  "version": "10.0.0",
-  "summary": "Version 10: the booth's scan-to-phone works again on the new photo cloud and opens the photo itself, the crop is a real crop with handles on every side, PCs write only to a new Shared folder so Data can be locked, and a test copy can never be mistaken for the live shop.",
-  "url": "https://github.com/LexiDiwa/basecamp-launcher/releases/tag/v10.0.0"
+  "version": "11.0.0",
+  "summary": "Version 11: members' game progress is saved to the server and put back on any PC - a disk icon shows at a glance whether saving works, staff add members in the Admin, and the Admin locks itself when left alone.",
+  "url": "https://github.com/LexiDiwa/basecamp-launcher/releases/tag/v11.0.0"
 }
