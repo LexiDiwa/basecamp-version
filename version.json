@@ -1,5 +1,5 @@
 {
-  "version": "11.0.0",
-  "summary": "Version 11: members' game progress is saved to the server and put back on any PC - a disk icon shows at a glance whether saving works, staff add members in the Admin, and the Admin locks itself when left alone.",
-  "url": "https://github.com/LexiDiwa/basecamp-launcher/releases/tag/v11.0.0"
+  "version": "12.0.0",
+  "summary": "Version 12: members can go back to an older save from the disk icon, each game's saves are held to a size limit (200 MB unless you change it), Photo of the Month sits beside Player of the Month, and any kept backup can be restored with one button.",
+  "url": "https://github.com/LexiDiwa/basecamp-launcher/releases/tag/v12.0.0"
 }
